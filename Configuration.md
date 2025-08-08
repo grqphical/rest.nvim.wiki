@@ -5,20 +5,24 @@ In order to apply these options you must call `rest.setup()` with your configura
 Example:
 ```lua
 require("rest").setup{
-    default_headers = {
-        "Authorization: Bearer MYTOKEN",
-    }
+    default = {
+        headers = { "Authorization: Bearer MYTOKEN" },
+    },
+    request_template = "url: https://httpbin.org/get"
 }
 ```
 
 ## Configuration Options
 
-`default_headers` - `array` Headers to include in all requests. Format should be key: value
+### `default`
+`default.headers` - `array` Headers to include in all requests. Format should be key: value
 
-`default_method` - `string` HTTP method to use by default in all requests. Defaults to `GET`
+`default.method` - `string` HTTP method to use by default in all requests. Defaults to `GET`
 
-`default_version` - `string` HTTP method to use by default in all requests. Defaults to HTTP/1.1
+`default.version` - `string` HTTP method to use by default in all requests. Defaults to HTTP/1.1
 
-`default_body` - `string` Default body contents for all requests
+`default.body` - `string` Default body contents for all requests
+
+### Other Configurations
 
 `request_template` - `string` Any string set here will be set as the request buffer's contents by default
