@@ -20,3 +20,5 @@ require("rest").setup{
 `default_version` - `string` HTTP method to use by default in all requests. Defaults to HTTP/1.1
 
 `default_body` - `string` Default body contents for all requests
+
+`request_template` - `string` Any string set here will be set as the request buffer's contents by default
