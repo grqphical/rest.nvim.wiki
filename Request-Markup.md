@@ -5,6 +5,8 @@ Example:
 url: https://github.com
 ```
 
+Lines that are comments must start with `#`
+
 ## List of implemented keys
 
 | Key     | Description                  | Default  |
