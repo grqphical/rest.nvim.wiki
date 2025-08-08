@@ -1,4 +1,4 @@
-`rest.nvim` uses a very simple request markup similar to YAML where keys and values are seperated by colons
+`rest.nvim` uses a very simple request markup similar to YAML where keys and values are separated by colons
 
 Example:
 ```
